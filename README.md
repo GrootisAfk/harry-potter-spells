@@ -46,4 +46,4 @@ Then open http://localhost:8000. Opening `index.html` directly will not play aud
 
 Spell list and meanings are based on the [Harry Potter Wiki](https://harrypotter.fandom.com/wiki/List_of_spells) and a [StudyLib spell list](https://studylib.net/doc/8754825/the-complete-list-of-all-spells-used-in-the-harry-potter).
 
-This is an unofficial fan project. It is not affiliated with or endorsed by J.K. Rowling or Warner Bros. Harry Potter names belong to their owners.
+This is an unofficial fan project. It is not affiliated with or endorsed by J.K. Rowling or Warner Bros. Harry Potter names belong to their owners. 
